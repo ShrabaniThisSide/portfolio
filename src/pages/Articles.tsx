@@ -5,6 +5,11 @@ import newsBackground from '../assets/news.jpg';
 const Articles = () => {
   const articles = [
     {
+      title: "AI adoption puts enterprise data governance under focus amid DPDP implementation",
+      description: "As Indian enterprises expand AI across business workflows, growing data movement across applications and cloud platforms is bringing consent, accountability and personal data protection under greater scrutiny amid the phased implementation of India's DPDP framework.",
+      link: "https://www.expresscomputer.in/news/ai-adoption-puts-enterprise-data-governance-under-focus-amid-dpdp-implementation/141292/"
+    },
+    {
       title: "India sets the stage for US obesity price war - Reuters Breakingviews",
       description: "India's rapidly growing obesity problem has created a new battleground for weight-loss drugmakers. Novo Nordisk's lower-priced Ozempic launch, following Eli Lilly's Mounjaro and Novo's Wegovy, offers a glimpse of the price competition that could intensify in the United States when key patents expire.",
       link: "https://www.breakingviews.com/columns/considered-view/india-sets-stage-us-obesity-price-war-2026-01-09/"
